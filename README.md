@@ -1,4 +1,4 @@
-![Fleaflet Logo](https://i.imgur.com/1bYXdK8.png)
+# flutter_map
 
 **Experimental**
 
